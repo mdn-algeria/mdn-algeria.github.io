@@ -51,6 +51,27 @@
       nav ol { columns: 1; }
       article { border-radius: 12px; padding: 20px; }
     }
+    /* Reading and navigation refinements */
+    body { line-height: 1.8; }
+    header { position: relative; overflow: hidden; background: linear-gradient(125deg, #013b25, #075e3a); }
+    header::after { content: ""; position: absolute; inset: auto -8rem -15rem auto; width: 30rem; height: 30rem; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; pointer-events: none; }
+    .publisher { display: flex; align-items: center; gap: .7rem; letter-spacing: .025em; }
+    .publisher::before { content: ""; width: 1.8rem; height: 3px; border-radius: 2px; background: #a9d6b9; }
+    .layout { gap: clamp(24px, 3vw, 40px); }
+    nav { padding: 20px 14px 20px 0; }
+    nav h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 14px 10px; }
+    nav a { border-radius: 0 7px 7px 0; padding: 9px 12px; transition: background-color .15s, color .15s, border-color .15s; }
+    nav a:focus-visible { outline: 2px solid var(--green); outline-offset: -2px; }
+    article { box-shadow: 0 12px 32px rgba(16, 54, 34, .05); }
+    article p, article li { max-width: 72ch; }
+    article h2 { max-width: 48ch; }
+    section + section { padding-top: 32px; margin-top: 34px; }
+    .skip-link { position: absolute; z-index: 10; top: .75rem; left: .75rem; padding: .65rem 1rem; background: #fff; color: #014a2c; border-radius: 6px; transform: translateY(-200%); }
+    .skip-link:focus { transform: translateY(0); }
+    @media (max-width: 800px) {
+      nav { padding: 20px; }
+      nav h2 { margin-left: 0; }
+    }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     @media print {
       body { background: white; color: black; font-size: 11pt; }
@@ -67,6 +88,7 @@
   </style>
 </head>
 <body id="haut">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
   <header>
     <div class="wrap">
       <p class="publisher">Ministère de la Défense nationale – Algérie</p>
@@ -95,7 +117,7 @@
         <li><a href="#article-16">Article 16 – Coordonnées et réclamations</a></li>
       </ol>
     </nav>
-    <article aria-label="Politique de confidentialité et d’utilisation de l’application MDNews">
+    <article id="contenu" tabindex="-1" aria-label="Politique de confidentialité et d’utilisation de l’application MDNews">
       <section id="article-1" aria-labelledby="heading-1">
         <h2 id="heading-1">Article 1 – Objet et champ d’application</h2>
         <p>La présente politique fixe les conditions d’accès et d’utilisation de l’application mobile « MDNews » et précise les modalités de traitement et de protection des données à caractère personnel liées à son fonctionnement. Elle s’applique à toute personne utilisant l’application. La consultation du service ne vaut pas consentement à des traitements facultatifs pour lesquels un consentement distinct est requis.</p>
