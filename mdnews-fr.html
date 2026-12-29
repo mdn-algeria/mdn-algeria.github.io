@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Politique de confidentialité et d’utilisation de l’application MDNews.">
+  <meta name="theme-color" content="#014a2c">
+  <title>Politique de confidentialité et d’utilisation de l’application MDNews</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --green: #014a2c;
+      --ink: #203129;
+      --muted: #52645b;
+      --line: #dce7e0;
+      --paper: #fff;
+      --background: #f3f6f4;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--background); color: var(--ink); font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.75; }
+    .wrap { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    header { color: white; background: var(--green); padding: clamp(2.25rem, 6vw, 4.5rem) 0; }
+    .publisher { margin: 0 0 1rem; color: #dcece3; font-size: .88rem; font-weight: 600; }
+    h1 { max-width: 850px; font-size: clamp(1.9rem, 4.6vw, 3.2rem); line-height: 1.15; letter-spacing: -.035em; margin: 0; font-weight: 750; }
+    .layout { display: grid; grid-template-columns: 260px minmax(0,1fr); align-items: start; gap: 36px; padding-block: 40px 64px; }
+    nav { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; padding-right: 12px; scrollbar-width: thin; }
+    nav h2 { margin: 0 0 12px; font-size: 1rem; color: var(--green); }
+    nav ol { list-style: none; padding: 0; margin: 0; }
+    nav a { display: block; padding: 8px 10px; border-left: 2px solid var(--line); color: var(--muted); font-size: .86rem; line-height: 1.45; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { color: var(--green); border-color: var(--green); background: #e6eee9; }
+    article { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: clamp(24px, 5vw, 52px); min-width: 0; }
+    section { scroll-margin-top: 24px; }
+    section + section { border-top: 1px solid var(--line); padding-top: 28px; margin-top: 30px; }
+    article h2 { color: var(--green); font-size: clamp(1.15rem, 2.3vw, 1.45rem); line-height: 1.4; margin: 0 0 14px; letter-spacing: -.018em; }
+    p { margin: 0 0 1rem; }
+    section p:last-child { margin-bottom: 0; }
+    a { color: var(--green); text-decoration-thickness: .08em; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; border-radius: 2px; }
+    section:target h2 { text-decoration: underline; text-decoration-color: #80b19b; text-underline-offset: .22em; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 22px 0; font-size: .85rem; }
+    .footer-row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .layout { grid-template-columns: 1fr; gap: 24px; padding-block: 24px 36px; }
+      nav { position: static; max-height: none; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+      nav ol { columns: 2; column-gap: 16px; }
+      nav li { break-inside: avoid; }
+    }
+    @media (max-width: 480px) {
+      .wrap { width: calc(100% - 28px); }
+      nav ol { columns: 1; }
+      article { border-radius: 12px; padding: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      body { background: white; color: black; font-size: 11pt; }
+      header { padding: 0 0 18pt; background: white; color: black; }
+      .publisher { color: black; }
+      .wrap { width: 100%; }
+      .layout { display: block; padding: 0; }
+      nav, footer { display: none; }
+      article { border: 0; padding: 0; }
+      article h2 { color: black; break-after: avoid; }
+      section + section { padding-top: 12pt; margin-top: 12pt; }
+      a { color: black; }
+    }
+  </style>
+</head>
+<body id="haut">
+  <header>
+    <div class="wrap">
+      <p class="publisher">Ministère de la Défense nationale – Algérie</p>
+      <h1>Politique de confidentialité et d’utilisation de l’application MDNews</h1>
+    </div>
+  </header>
+  <main class="wrap layout">
+    <nav aria-label="Sommaire">
+      <h2>Sommaire</h2>
+      <ol>
+        <li><a href="#article-1">Article 1 – Objet et champ d’application</a></li>
+        <li><a href="#article-2">Article 2 – Identification de l’éditeur</a></li>
+        <li><a href="#article-3">Article 3 – Présentation et finalité de l’application</a></li>
+        <li><a href="#article-4">Article 4 – Conditions d’accès et d’utilisation</a></li>
+        <li><a href="#article-5">Article 5 – Propriété intellectuelle</a></li>
+        <li><a href="#article-6">Article 6 – Obligations de l’utilisateur</a></li>
+        <li><a href="#article-7">Article 7 – Protection des données à caractère personnel</a></li>
+        <li><a href="#article-8">Article 8 – Services tiers, destinataires et transferts</a></li>
+        <li><a href="#article-9">Article 9 – Notifications et autorisations</a></li>
+        <li><a href="#article-10">Article 10 – Conservation et suppression des données</a></li>
+        <li><a href="#article-11">Article 11 – Sécurité et confidentialité</a></li>
+        <li><a href="#article-12">Article 12 – Droits des utilisateurs</a></li>
+        <li><a href="#article-13">Article 13 – Responsabilité et disponibilité du service</a></li>
+        <li><a href="#article-14">Article 14 – Modification de la politique</a></li>
+        <li><a href="#article-15">Article 15 – Droit applicable, langue et règlement des litiges</a></li>
+        <li><a href="#article-16">Article 16 – Coordonnées et réclamations</a></li>
+      </ol>
+    </nav>
+    <article aria-label="Politique de confidentialité et d’utilisation de l’application MDNews">
+      <section id="article-1" aria-labelledby="heading-1">
+        <h2 id="heading-1">Article 1 – Objet et champ d’application</h2>
+        <p>La présente politique fixe les conditions d’accès et d’utilisation de l’application mobile « MDNews » et précise les modalités de traitement et de protection des données à caractère personnel liées à son fonctionnement. Elle s’applique à toute personne utilisant l’application. La consultation du service ne vaut pas consentement à des traitements facultatifs pour lesquels un consentement distinct est requis.</p>
+      </section>
+      <section id="article-2" aria-labelledby="heading-2">
+        <h2 id="heading-2">Article 2 – Identification de l’éditeur</h2>
+        <p>L’application « MDNews » est éditée par le Ministère de la Défense nationale de la République algérienne démocratique et populaire (ci-après « le MDN »). Le MDN est également propriétaire des contenus institutionnels dont il assure la publication. La Direction de l’information et de la communication constitue le point de contact technique indiqué à l’article 16. Le MDN est désigné dans le présent projet comme responsable du traitement, sous réserve de confirmation de cette qualité par l’autorité institutionnelle compétente.</p>
+      </section>
+      <section id="article-3" aria-labelledby="heading-3">
+        <h2 id="heading-3">Article 3 – Présentation et finalité de l’application</h2>
+        <p>MDNews a pour vocation de faciliter l’accès du public aux informations officielles du MDN : actualités, communiqués, publications, images, documents et vidéos institutionnels. Les informations sont issues du site officiel du MDN et, pour les vidéos, de ses publications sur YouTube. L’application ne constitue ni un service de démarches administratives ni un canal de signalement ou d’urgence.</p>
+      </section>
+      <section id="article-4" aria-labelledby="heading-4">
+        <h2 id="heading-4">Article 4 – Conditions d’accès et d’utilisation</h2>
+        <p>L’accès à MDNews est gratuit, sans inscription, création de compte, authentification, abonnement payant ni achat intégré. L’application ne comporte pas de dispositif publicitaire propre. Les éventuels frais de connexion ou de données mobiles relèvent du contrat de l’utilisateur avec son opérateur de télécommunications. Le fonctionnement de certaines fonctionnalités nécessite un accès à Internet. La présence éventuelle de contenus ou messages propres au lecteur vidéo tiers relève des conditions de ce fournisseur.</p>
+      </section>
+      <section id="article-5" aria-labelledby="heading-5">
+        <h2 id="heading-5">Article 5 – Propriété intellectuelle</h2>
+        <p>Les contenus institutionnels originaux (textes, images, documents, vidéos, signes distinctifs et éléments graphiques) relèvent des droits du MDN, sans préjudice des droits appartenant à des tiers. La consultation des contenus, l’enregistrement des PDF mis à disposition et le partage des articles au moyen des fonctionnalités prévues sont permis dans les limites fixées par la législation applicable. Le partage doit préserver la source, le sens et l’intégrité de l’information. L’accès au service n’emporte aucune cession de droits. Toute exploitation non autorisée, notamment à des fins commerciales, ainsi que toute utilisation des signes institutionnels laissant croire à une affiliation officielle, demeure soumise aux droits et autorisations applicables. Ces dispositions ne limitent pas les usages permis par la loi.</p>
+      </section>
+      <section id="article-6" aria-labelledby="heading-6">
+        <h2 id="heading-6">Article 6 – Obligations de l’utilisateur</h2>
+        <p>L’utilisateur est tenu de respecter la législation en vigueur et les droits des tiers. Il s’abstient notamment d’altérer le fonctionnement de l’application, de tenter un accès non autorisé aux systèmes ou aux données, d’introduire des éléments malveillants ou de porter atteinte à l’intégrité des contenus. Il lui appartient de protéger son terminal et d’utiliser une version de l’application provenant d’une source de distribution autorisée.</p>
+      </section>
+      <section id="article-7" aria-labelledby="heading-7">
+        <h2 id="heading-7">Article 7 – Protection des données à caractère personnel</h2>
+        <p>Les traitements sont encadrés par la loi n° 18-07 du 10 juin 2018 relative à la protection des personnes physiques dans le traitement des données à caractère personnel, modifiée et complétée par la loi n° 25-11 du 24 juillet 2025. L’application ne demande ni nom, ni adresse électronique, ni numéro de téléphone lors de son utilisation, et ne requiert pas d’autorisation de géolocalisation. Elle n’intègre pas de module dédié de publicité, d’analyse d’audience ou de rapport de plantage. Cela n’exclut pas les traitements techniques nécessaires à la fourniture du service par les prestataires mentionnés ci-après.</p>
+        <p>Les requêtes réseau peuvent communiquer une adresse IP, des informations sur le terminal, l’application ou le navigateur, des paramètres de connexion et des journaux techniques aux serveurs sollicités. Les notifications impliquent des identifiants techniques de l’installation ou des jetons de messagerie, ainsi que des informations liées à l’abonnement et à la remise des messages. Ces données sont utilisées pour la fourniture du service, son fonctionnement, la sécurité et, le cas échéant, les notifications. Les échanges effectués volontairement avec le MDN peuvent également contenir les coordonnées et informations transmises par l’utilisateur, aux fins de traiter sa demande. Le MDN ne commercialise pas les données des utilisateurs. Les traitements facultatifs soumis au consentement ne peuvent être assimilés à l’acceptation générale des conditions d’utilisation.</p>
+      </section>
+      <section id="article-8" aria-labelledby="heading-8">
+        <h2 id="heading-8">Article 8 – Services tiers, destinataires et transferts</h2>
+        <p>Le site officiel du MDN (<a href="https://www.mdn.dz">https://www.mdn.dz</a>) fournit les actualités et documents. Google Firebase Cloud Messaging (FCM) assure l’acheminement des notifications dans les versions configurées à cet effet ; Cloudflare Workers intervient dans l’infrastructure d’envoi. Le lecteur YouTube intégré peut transmettre à Google/YouTube des informations techniques lors de son chargement et des données supplémentaires lors de la lecture. Des informations peuvent également être communiquées à l’application ou au service choisi par l’utilisateur lorsqu’il partage un article.</p>
+        <p>Ces prestataires peuvent traiter des données selon leurs rôles et leurs conditions propres, notamment pour fournir, sécuriser et administrer leurs services. Le recours à des infrastructures internationales peut impliquer un traitement ou un transfert hors d’Algérie. Le MDN doit s’assurer du respect des conditions légales applicables à ces transferts, notamment des autorisations requises, le cas échéant. Les données peuvent être communiquées aux autorités habilitées lorsque la loi l’exige.</p>
+        <p>Informations complémentaires : confidentialité Firebase (<a href="https://firebase.google.com/support/privacy/">https://firebase.google.com/support/privacy/</a>), politique de confidentialité Cloudflare (<a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>), règles de confidentialité Google (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>). Conditions d’utilisation de YouTube : <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms.</a></p>
+      </section>
+      <section id="article-9" aria-labelledby="heading-9">
+        <h2 id="heading-9">Article 9 – Notifications et autorisations</h2>
+        <p>Les notifications sont facultatives. L’utilisateur peut les autoriser ou les désactiver dans les réglages du système d’exploitation et, lorsque l’option est disponible, dans les paramètres de l’application. Elles concernent les actualités du MDN. Leur désactivation n’empêche pas l’accès aux contenus. Elle arrête l’affichage des notifications, mais ne provoque pas nécessairement la suppression immédiate des identifiants techniques gérés par Firebase. L’application utilise la connexion Internet et les fonctionnalités du terminal nécessaires à son fonctionnement. L’enregistrement d’un PDF est déclenché par l’utilisateur et utilise le mécanisme de stockage prévu par le système.</p>
+      </section>
+      <section id="article-10" aria-labelledby="heading-10">
+        <h2 id="heading-10">Article 10 – Conservation et suppression des données</h2>
+        <p>Les actualités et images peuvent être conservées temporairement dans le cache local pour accélérer leur consultation. Les documents PDF enregistrés à la demande de l’utilisateur sont conservés dans le dossier de téléchargement du terminal jusqu’à leur suppression par l’utilisateur ; ils peuvent subsister après la désinstallation. Les données propres à l’application peuvent être effacées dans les réglages du terminal ou par désinstallation, sous réserve des mécanismes de sauvegarde du système et des fichiers enregistrés séparément.</p>
+        <p>Les identifiants de notification et les éventuels journaux techniques ne doivent être conservés que pendant la durée nécessaire à la finalité correspondante, notamment la fourniture du service, la sécurité et l’exécution des obligations légales. La suppression des identifiants et traces détenus par les prestataires peut prendre un délai lié à leurs cycles de conservation et de sauvegarde. L’utilisateur peut adresser une demande d’effacement au contact prévu à l’article 16. Aucun compte utilisateur n’étant créé, aucune procédure de suppression de compte n’est nécessaire.</p>
+      </section>
+      <section id="article-11" aria-labelledby="heading-11">
+        <h2 id="heading-11">Article 11 – Sécurité et confidentialité</h2>
+        <p>Le traitement des données doit être limité aux besoins du service. Le MDN veille à la mise en œuvre de mesures techniques et organisationnelles appropriées et proportionnées aux risques, notamment la protection des accès, la sécurisation des échanges, la limitation des habilitations et la gestion des incidents. Aucun système d’information ne peut garantir une sécurité absolue. L’utilisateur peut signaler tout incident ou anomalie au contact indiqué à l’article 16. Les éventuelles violations de données sont traitées conformément aux obligations légales applicables.</p>
+      </section>
+      <section id="article-12" aria-labelledby="heading-12">
+        <h2 id="heading-12">Article 12 – Droits des utilisateurs</h2>
+        <p>Dans les conditions prévues par la loi n° 18-07 modifiée et complétée, la personne concernée bénéficie notamment des droits à l’information, à l’accès, à la rectification, ainsi qu’à l’effacement ou au verrouillage des données traitées en méconnaissance de la loi et du droit d’opposition lorsque celui-ci est applicable. Elle peut retirer son consentement pour les traitements fondés sur celui-ci. Les demandes sont adressées au point de contact indiqué à l’article 16, en précisant l’application concernée et l’objet de la demande. Seules les informations nécessaires à leur traitement et, le cas échéant, à la vérification de l’identité peuvent être sollicitées. La personne peut également saisir l’Autorité nationale de protection des données à caractère personnel (ANPDP) : <a href="https://plaintes.anpdp.dz">https://plaintes.anpdp.dz.</a></p>
+      </section>
+      <section id="article-13" aria-labelledby="heading-13">
+        <h2 id="heading-13">Article 13 – Responsabilité et disponibilité du service</h2>
+        <p>Le MDN s’attache à fournir une information institutionnelle fidèle et actualisée. Les informations peuvent être corrigées ou mises à jour sur leurs sources officielles. La disponibilité du service peut être affectée par des opérations de maintenance, des difficultés de réseau, des incidents techniques ou l’indisponibilité de prestataires externes. Les notifications ne constituent pas une garantie de réception immédiate ni un dispositif d’alerte d’urgence. Ces dispositions ne font pas obstacle aux responsabilités auxquelles le MDN est tenu en vertu de la législation applicable.</p>
+      </section>
+      <section id="article-14" aria-labelledby="heading-14">
+        <h2 id="heading-14">Article 14 – Modification de la politique</h2>
+        <p>La présente politique peut être actualisée en fonction des évolutions législatives, techniques ou fonctionnelles du service. La version en vigueur est accessible depuis l’application et sa page publique de confidentialité. Une modification substantielle est portée à la connaissance des utilisateurs par un moyen approprié ; lorsqu’un nouveau traitement exige leur consentement, celui-ci est recueilli conformément à la législation applicable.</p>
+      </section>
+      <section id="article-15" aria-labelledby="heading-15">
+        <h2 id="heading-15">Article 15 – Droit applicable, langue et règlement des litiges</h2>
+        <p>La présente politique est soumise à la législation et à la réglementation algériennes en vigueur. En cas de difficulté d’interprétation ou d’application, l’utilisateur peut saisir le point de contact du MDN afin de rechercher une solution appropriée, sans préjudice de ses voies de recours légales. Tout litige relève des autorités et juridictions compétentes conformément au droit applicable. La présente politique est établie en arabe et en français ; en cas de divergence d’interprétation, la version arabe prévaut, sous réserve des règles impératives applicables.</p>
+      </section>
+      <section id="article-16" aria-labelledby="heading-16">
+        <h2 id="heading-16">Article 16 – Coordonnées et réclamations</h2>
+        <p>Ministère de la Défense nationale – Algérie (MDN)</p>
+        <p>Adresse : B.P. 184, Alger-Gare, Alger, Algérie.</p>
+        <p>Téléphone : +213 (0)21 71 15 15</p>
+        <p>Courriel : <a href="mailto:contact-mdn@mdn.dz">contact-mdn@mdn.dz</a></p>
+        <p>Site web : <a href="https://www.mdn.dz">https://www.mdn.dz</a></p>
+        <p>Service de développement des applications : <a href="mailto:dic@mdn.dz">dic@mdn.dz</a></p>
+        <p>Les questions relatives à la présente politique, les demandes d’exercice des droits et les réclamations peuvent être adressées à ces contacts, en indiquant le nom de l’application.</p>
+      </section>
+    </article>
+  </main>
+  <footer>
+    <div class="wrap footer-row">
+      <span>MDNews · Ministère de la Défense nationale</span>
+      <a href="#haut">Retour en haut ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
