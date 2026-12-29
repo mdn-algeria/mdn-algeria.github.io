@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="سياسة الخصوصية وشروط استعمال تطبيق السليل.">
+  <meta name="theme-color" content="#014a2c">
+  <title>سياسة الخصوصية وشروط استعمال تطبيق السليل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --green: #014a2c;
+      --ink: #203129;
+      --muted: #52645b;
+      --line: #dce7e0;
+      --paper: #fff;
+      --background: #f3f6f4;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--background); color: var(--ink); font-family: "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 16px; line-height: 1.75; }
+    .wrap { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+    header { color: white; background: var(--green); padding: clamp(.85rem, 1.5vw, 1.2rem) 0; }
+    .publisher { margin: 0 0 .3rem; color: #dcece3; font-size: .88rem; font-weight: 600; }
+    h1 { max-width: 850px; font-size: clamp(1.3rem, 2.3vw, 1.8rem); line-height: 1.15; letter-spacing: -.035em; margin: 0; font-weight: 750; }
+    .layout { display: grid; grid-template-columns: 260px minmax(0,1fr); align-items: start; gap: 36px; padding-block: 40px 64px; }
+    nav { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; padding-right: 12px; scrollbar-width: thin; }
+    nav h2 { margin: 0 0 12px; font-size: 1rem; color: var(--green); }
+    nav ol { list-style: none; padding: 0; margin: 0; }
+    nav a { display: block; padding: 8px 10px; border-left: 2px solid var(--line); color: var(--muted); font-size: .86rem; line-height: 1.45; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { color: var(--green); border-color: var(--green); background: #e6eee9; }
+    article { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: clamp(24px, 5vw, 52px); min-width: 0; }
+    section { scroll-margin-top: 24px; }
+    section + section { border-top: 1px solid var(--line); padding-top: 28px; margin-top: 30px; }
+    article h2 { color: var(--green); font-size: clamp(1.15rem, 2.3vw, 1.45rem); line-height: 1.4; margin: 0 0 14px; letter-spacing: -.018em; }
+    p { margin: 0 0 1rem; }
+    section p:last-child { margin-bottom: 0; }
+    a { color: var(--green); text-decoration-thickness: .08em; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:focus-visible { outline: 2px solid var(--green); outline-offset: 4px; border-radius: 2px; }
+    section:target h2 { text-decoration: underline; text-decoration-color: #80b19b; text-underline-offset: .22em; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 22px 0; font-size: .85rem; }
+    .footer-row { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .layout { grid-template-columns: 1fr; gap: 24px; padding-block: 24px 36px; }
+      nav { position: static; max-height: none; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 20px; }
+      nav ol { columns: 2; column-gap: 16px; }
+      nav li { break-inside: avoid; }
+    }
+    @media (max-width: 480px) {
+      .wrap { width: calc(100% - 28px); }
+      nav ol { columns: 1; }
+      article { border-radius: 12px; padding: 20px; }
+    }
+    /* Reading and navigation refinements */
+    body { line-height: 1.8; }
+    header { position: relative; overflow: hidden; background: linear-gradient(125deg, #013b25, #075e3a); }
+    header::after { content: ""; position: absolute; inset: auto -8rem -15rem auto; width: 30rem; height: 30rem; border: 1px solid rgba(255,255,255,.12); border-radius: 50%; pointer-events: none; }
+    .publisher { display: flex; align-items: center; gap: .7rem; letter-spacing: .025em; }
+    header .wrap { text-align: center; }
+    header .publisher { justify-content: center; }
+    header h1 { margin-inline: auto; }
+    .layout { gap: clamp(24px, 3vw, 40px); }
+    nav { padding: 20px 14px 20px 0; }
+    nav { scrollbar-width: thin; scrollbar-color: #b8cbbf transparent; }
+    nav::-webkit-scrollbar { width: 5px; }
+    nav::-webkit-scrollbar-track { background: transparent; }
+    nav::-webkit-scrollbar-thumb { background: #b8cbbf; border-radius: 999px; }
+    nav::-webkit-scrollbar-thumb:hover { background: #88a995; }
+    nav h2 { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; margin: 0 0 14px 10px; }
+    nav a { border-radius: 0 7px 7px 0; padding: 9px 12px; transition: background-color .15s, color .15s, border-color .15s; }
+    nav a:focus-visible { outline: 2px solid var(--green); outline-offset: -2px; }
+    article { box-shadow: 0 12px 32px rgba(16, 54, 34, .05); }
+    article p, article li { max-width: 72ch; }
+    article h2 { max-width: 48ch; }
+    section + section { padding-top: 32px; margin-top: 34px; }
+    .skip-link { position: absolute; z-index: 10; top: .75rem; left: .75rem; padding: .65rem 1rem; background: #fff; color: #014a2c; border-radius: 6px; transform: translateY(-200%); }
+    .skip-link:focus { transform: translateY(0); }
+    @media (max-width: 800px) {
+      nav { padding: 20px; }
+      nav h2 { margin-left: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      body { background: white; color: black; font-size: 11pt; }
+      header { padding: 0 0 18pt; background: white; color: black; }
+      .publisher { color: black; }
+      .wrap { width: 100%; }
+      .layout { display: block; padding: 0; }
+      nav, footer { display: none; }
+      article { border: 0; padding: 0; }
+      article h2 { color: black; break-after: avoid; }
+      section + section { padding-top: 12pt; margin-top: 12pt; }
+      a { color: black; }
+    }
+  </style>
+<style>
+    nav a { border-left: 0; border-right: 2px solid var(--line); border-radius: 7px 0 0 7px; }
+    nav a:hover, nav a:focus-visible { border-color: var(--green); }
+    nav { padding-right: 0; padding-left: 14px; }
+    nav h2 { margin-right: 10px; margin-left: 0; }
+    .skip-link { left: auto; right: .75rem; }
+    @media (max-width: 800px) { nav { padding: 20px; } nav h2 { margin-right: 0; } }
+  </style>
+</head>
+<body id="haut">
+  <a class="skip-link" href="#contenu">الانتقال إلى المحتوى</a>
+  <header><div class="wrap">
+    <p class="publisher">وزارة الدفاع الوطني – الجزائر</p>
+    <h1>سياسة الخصوصية وشروط استعمال تطبيق السليل</h1>
+  </div></header>
+  <main class="wrap layout">
+    <nav aria-label="الفهرس"><h2>الفهرس</h2><ol>
+      <li><a href="#article-1">المادة 1 – الهدف ونطاق التطبيق</a></li>
+      <li><a href="#article-2">المادة 2 – التعريف بالناشر</a></li>
+      <li><a href="#article-3">المادة 3 – تقديم التطبيق والغرض منه</a></li>
+      <li><a href="#article-4">المادة 4 – شروط الولوج والاستعمال</a></li>
+      <li><a href="#article-5">المادة 5 – الملكية الفكرية</a></li>
+      <li><a href="#article-6">المادة 6 – التزامات المستعمل</a></li>
+      <li><a href="#article-7">المادة 7 – حماية المعطيات ذات الطابع الشخصي</a></li>
+      <li><a href="#article-8">المادة 8 – خدمات الغير والجهات المستفيدة ونقل المعطيات</a></li>
+      <li><a href="#article-9">المادة 9 – الإشعارات والأذونات</a></li>
+      <li><a href="#article-10">المادة 10 – الاحتفاظ بالمعطيات وحذفها</a></li>
+      <li><a href="#article-11">المادة 11 – الأمن والسرية</a></li>
+      <li><a href="#article-12">المادة 12 – حقوق المستعملين</a></li>
+      <li><a href="#article-13">المادة 13 – المسؤولية وتوفر الخدمة</a></li>
+      <li><a href="#article-14">المادة 14 – تعديل السياسة</a></li>
+      <li><a href="#article-15">المادة 15 – القانون المطبق واللغة وتسوية النزاعات</a></li>
+      <li><a href="#article-16">المادة 16 – بيانات الاتصال والشكاوى</a></li>
+    </ol></nav>
+    <article id="contenu" tabindex="-1" aria-label="سياسة الخصوصية وشروط استعمال تطبيق السليل">
+      <section id="article-1" aria-labelledby="heading-1">
+        <h2 id="heading-1">المادة 1 – الهدف ونطاق التطبيق</h2>
+        <p>تحدد هذه السياسة شروط الولوج إلى تطبيق «السليل» للهواتف النقالة واستعماله، وتبين كيفيات معالجة المعطيات ذات الطابع الشخصي المرتبطة بتشغيله وحمايتها. وتسري أحكامها على كل مستعمل للتطبيق. ولا يعد تصفح التطبيق موافقة على المعالجات الاختيارية التي تستوجب موافقة مستقلة.</p>
+      </section>
+      <section id="article-2" aria-labelledby="heading-2">
+        <h2 id="heading-2">المادة 2 – التعريف بالناشر</h2>
+        <p>تتولى وزارة الدفاع الوطني للجمهورية الجزائرية الديمقراطية الشعبية، المشار إليها فيما يلي بـ«الوزارة»، نشر تطبيق «السليل»، وهي المالكة كذلك للمحتويات المؤسساتية التي تتولى نشرها. وتعد مديرية الإعلام والاتصال جهة الاتصال التقنية المشار إليها في المادة 16. وتعتمد الوزارة في مشروع هذه السياسة بصفتها المسؤول عن المعالجة، رهنا بتأكيد هذه الصفة من قبل السلطة المؤسساتية المختصة.</p>
+      </section>
+      <section id="article-3" aria-labelledby="heading-3">
+        <h2 id="heading-3">المادة 3 – تقديم التطبيق والغرض منه</h2>
+        <p>السليل خدمة إعلامية مؤسساتية تتيح للجمهور الاطلاع على فهرس حلقات البودكاست «السليل» والاستماع إليها عن طريق البث الصوتي عبر الإنترنت. وتستمد التسجيلات الصوتية من مصادر بث البودكاست، فيما يتم تحيين الفهرس استنادا إلى البيانات الوصفية المنشورة عبر الإنترنت. ولا يتضمن التطبيق مشغل يوتيوب أو خاصية تنزيل الحلقات. ولا يعد وسيلة لإنجاز الإجراءات الإدارية أو قناة للتبليغ أو للتدخل في حالات الطوارئ.</p>
+      </section>
+      <section id="article-4" aria-labelledby="heading-4">
+        <h2 id="heading-4">المادة 4 – شروط الولوج والاستعمال</h2>
+        <p>يقدم تطبيق «السليل» مجانا، دون تسجيل أو إنشاء حساب أو مصادقة أو اشتراك مدفوع أو عمليات شراء داخل التطبيق. ولا يتضمن التطبيق نظاما إعلانيا خاصا به. ويتحمل المستعمل، عند الاقتضاء، تكاليف الاتصال بالإنترنت أو بيانات الهاتف النقال وفقا للعقد المبرم مع متعامل الاتصالات الخاص به. ويتطلب تشغيل بعض الوظائف الاتصال بالإنترنت.</p>
+      </section>
+      <section id="article-5" aria-labelledby="heading-5">
+        <h2 id="heading-5">المادة 5 – الملكية الفكرية</h2>
+        <p>تخضع المحتويات المؤسساتية الأصلية، بما فيها الحلقات والنصوص والصور والشارات المميزة والعناصر البصرية، لحقوق وزارة الدفاع الوطني، دون المساس بحقوق الغير، ولا سيما المنتجين والجهات القائمة بالبث وأصحاب الحقوق المعنيين. ويجوز الاستماع إلى الحلقات لأغراض شخصية في إطار وظيفة البث عبر الإنترنت. ولا يتيح التطبيق تنزيل الحلقات أو مشاركتها عبر وظيفة مدمجة. ولا يترتب على الولوج إلى الخدمة أي تنازل عن الحقوق. ويظل كل استغلال غير مرخص به، لا سيما لأغراض تجارية، وكل استعمال للشارات المؤسساتية يوهم بوجود صفة أو ارتباط رسمي، خاضعا للحقوق والتراخيص المقررة قانونا. ولا تحد هذه الأحكام من أوجه الاستعمال التي يجيزها القانون.</p>
+      </section>
+      <section id="article-6" aria-labelledby="heading-6">
+        <h2 id="heading-6">المادة 6 – التزامات المستعمل</h2>
+        <p>يلتزم المستعمل باحترام التشريع المعمول به وحقوق الغير. ويمتنع، على وجه الخصوص، عن الإخلال بعمل التطبيق أو محاولة النفاذ غير المرخص به إلى الأنظمة أو المعطيات أو إدخال عناصر ضارة أو المساس بسلامة المحتويات. ويتعين عليه حماية جهازه واستعمال نسخة من التطبيق يتم الحصول عليها عبر مصدر توزيع معتمد.</p>
+      </section>
+      <section id="article-7" aria-labelledby="heading-7">
+        <h2 id="heading-7">المادة 7 – حماية المعطيات ذات الطابع الشخصي</h2>
+        <p>تخضع معالجة المعطيات لأحكام القانون رقم ‎18‑07‎ المؤرخ في 10 يونيو سنة 2018 والمتعلق بحماية الأشخاص الطبيعيين في مجال معالجة المعطيات ذات الطابع الشخصي، المعدل والمتمم بالقانون رقم ‎25‑11‎ المؤرخ في 24 يوليو سنة 2025. ولا يطلب التطبيق عند استعماله الاسم أو عنوان البريد الإلكتروني أو رقم الهاتف، كما لا يتطلب إذنا بتحديد الموقع الجغرافي. ولا يدمج وحدات مخصصة للإعلانات أو تحليل الجمهور أو الإبلاغ عن الأعطال. ولا ينفي ذلك وجود معالجات تقنية ضرورية لتوفير الخدمة من قبل مقدمي الخدمات المذكورين أدناه.</p>
+        <p>قد تفضي طلبات الاتصال عبر الشبكة إلى إرسال عنوان بروتوكول الإنترنت (IP)، ومعلومات عن الجهاز أو التطبيق أو المتصفح، ومعطيات الاتصال والسجلات التقنية إلى الخوادم المعنية. كما تستلزم الإشعارات معرفات تقنية لنسخة التطبيق المثبتة أو رموز المراسلة، ومعلومات متعلقة بالاشتراك في الإشعارات وتسليمها. وتستعمل هذه المعطيات لتوفير الخدمة وتشغيلها وتأمينها، وعند الاقتضاء، لإرسال الإشعارات. وقد تتضمن المراسلات التي يوجهها المستعمل طوعا إلى الوزارة بيانات اتصاله والمعلومات التي يقدمها قصد معالجة طلبه. ولا تقوم الوزارة بتسويق معطيات المستعملين. ولا يجوز اعتبار قبول شروط الاستعمال موافقة على المعالجات الاختيارية الخاضعة للموافقة.</p>
+      </section>
+      <section id="article-8" aria-labelledby="heading-8">
+        <h2 id="heading-8">المادة 8 – خدمات الغير والجهات المستفيدة ونقل المعطيات</h2>
+        <p>تتكفل خدمة Google Firebase Cloud Messaging (FCM) بإيصال الإشعارات المتعلقة بالحلقات الجديدة. وتستضيف خدمة Cloudflare Pages البيانات الوصفية للفهرس. وتتلقى خوادم بث البودكاست الطلبات اللازمة للتشغيل الصوتي، وقد تعالج على وجه الخصوص عناوين بروتوكول الإنترنت ومعلومات الاتصال والسجلات المرتبطة بها.</p>
+        <p>قد يعالج مقدمو الخدمات هذه المعطيات بحسب أدوارهم وشروطهم الخاصة، لا سيما لتوفير خدماتهم وتأمينها وإدارتها. وقد يترتب على الاستعانة ببنى تحتية دولية معالجة المعطيات أو نقلها خارج الجزائر. ويتعين على الوزارة ضمان مراعاة الشروط القانونية المطبقة على هذا النقل، بما في ذلك الحصول على التراخيص المطلوبة عند الاقتضاء. ويمكن إبلاغ السلطات المؤهلة بالمعطيات عندما يقتضي القانون ذلك.</p>
+        <p>للمزيد من المعلومات: سياسة خصوصية Firebase (<a href="https://firebase.google.com/support/privacy/" dir="ltr">https://firebase.google.com/support/privacy/</a>)، وسياسة خصوصية Cloudflare (<a href="https://www.cloudflare.com/privacypolicy/" dir="ltr">https://www.cloudflare.com/privacypolicy/</a>)، وسياسة خصوصية Google (<a href="https://policies.google.com/privacy" dir="ltr">https://policies.google.com/privacy</a>).</p>
+      </section>
+      <section id="article-9" aria-labelledby="heading-9">
+        <h2 id="heading-9">المادة 9 – الإشعارات والأذونات</h2>
+        <p>الإشعارات اختيارية، ويمكن للمستعمل تفعيلها أو تعطيلها من إعدادات نظام التشغيل، ومن إعدادات التطبيق عند توفر الخيار. وتعلم الإشعارات المستعمل بتوفر حلقات جديدة. ولا يحول تعطيلها دون الاطلاع على المحتويات. ويوقف التعطيل عرض الإشعارات، غير أنه لا يؤدي بالضرورة إلى الحذف الفوري للمعرفات التقنية التي تديرها خدمة Firebase. ويستعمل التطبيق الاتصال بالإنترنت ووظائف الجهاز اللازمة لتشغيله. وقد يستلزم تشغيل الصوت والتحكم في القراءة استعمال وظائف الوسائط المتعددة والتشغيل في الخلفية التي يتيحها النظام.</p>
+      </section>
+      <section id="article-10" aria-labelledby="heading-10">
+        <h2 id="heading-10">المادة 10 – الاحتفاظ بالمعطيات وحذفها</h2>
+        <p>تحفظ البيانات الوصفية للفهرس وموضع التوقف عن الاستماع محليا على الجهاز لتسهيل التصفح واستئناف الاستماع. ولا يتيح التطبيق تنزيل الحلقات للاستماع إليها دون اتصال. ويمكن محو المعطيات الخاصة بالتطبيق من إعدادات الجهاز أو بإزالة تثبيته، مع مراعاة آليات النسخ الاحتياطي للنظام والملفات المحفوظة بصورة مستقلة.</p>
+        <p>لا يجوز الاحتفاظ بمعرفات الإشعارات والسجلات التقنية المحتملة إلا خلال المدة اللازمة لتحقيق الغرض منها، لا سيما توفير الخدمة وتأمينها والوفاء بالالتزامات القانونية. وقد يستغرق حذف المعرفات والآثار التقنية الموجودة لدى مقدمي الخدمات مدة مرتبطة بدورات الاحتفاظ والنسخ الاحتياطي الخاصة بهم. ويمكن للمستعمل توجيه طلب محو المعطيات إلى جهة الاتصال المحددة في المادة 16. وبما أن التطبيق لا يتيح إنشاء حسابات، فلا تقتضي الخدمة إجراء خاصا بحذف الحسابات.</p>
+      </section>
+      <section id="article-11" aria-labelledby="heading-11">
+        <h2 id="heading-11">المادة 11 – الأمن والسرية</h2>
+        <p>يتعين حصر معالجة المعطيات في حدود احتياجات الخدمة. وتسهر الوزارة على اتخاذ تدابير تقنية وتنظيمية ملائمة ومتناسبة مع المخاطر، لا سيما حماية النفاذ وتأمين تبادل المعطيات وحصر الصلاحيات وتسيير الحوادث. ولا يمكن لأي نظام معلومات أن يضمن أمنا مطلقا. ويمكن للمستعمل الإبلاغ عن أي حادث أو خلل لدى جهة الاتصال الواردة في المادة 16. وتعالج حالات خرق أمن المعطيات، عند حدوثها، وفقا للالتزامات القانونية المعمول بها.</p>
+      </section>
+      <section id="article-12" aria-labelledby="heading-12">
+        <h2 id="heading-12">المادة 12 – حقوق المستعملين</h2>
+        <p>يتمتع الشخص المعني، وفقا للشروط المنصوص عليها في القانون رقم ‎18‑07‎ المعدل والمتمم، لا سيما بالحق في الإعلام والولوج إلى معطياته وتصحيحها، وكذا محو أو إغلاق المعطيات التي تمت معالجتها خلافا لأحكام القانون، والحق في الاعتراض متى كان ذلك جائزا. ويجوز له سحب موافقته بالنسبة للمعالجات القائمة عليها. وتوجه الطلبات إلى جهة الاتصال المحددة في المادة 16، مع بيان اسم التطبيق وموضوع الطلب. ولا تطلب إلا المعلومات الضرورية لمعالجة الطلب والتحقق من الهوية عند الاقتضاء. ويمكن للشخص المعني أيضا إخطار السلطة الوطنية لحماية المعطيات ذات الطابع الشخصي عبر الموقع: <a href="https://plaintes.anpdp.dz" dir="ltr">https://plaintes.anpdp.dz</a>.</p>
+      </section>
+      <section id="article-13" aria-labelledby="heading-13">
+        <h2 id="heading-13">المادة 13 – المسؤولية وتوفر الخدمة</h2>
+        <p>تحرص الوزارة على تقديم معلومات مؤسساتية دقيقة ومحينة. وقد تطرأ تصحيحات أو تحيينات على المعلومات في مصادرها الرسمية. وقد يتأثر توفر الخدمة بأشغال الصيانة أو صعوبات الاتصال أو الحوادث التقنية أو عدم توفر خدمات الغير. ولا تشكل الإشعارات ضمانا للاستلام الفوري ولا وسيلة للإنذار في حالات الطوارئ. ولا تحول هذه الأحكام دون قيام المسؤولية التي تخضع لها الوزارة بموجب التشريع المعمول به.</p>
+      </section>
+      <section id="article-14" aria-labelledby="heading-14">
+        <h2 id="heading-14">المادة 14 – تعديل السياسة</h2>
+        <p>يمكن تحيين هذه السياسة تبعا للتطورات التشريعية أو التقنية أو الوظيفية للخدمة. وتتاح النسخة السارية منها عبر التطبيق والصفحة العمومية لسياسة الخصوصية. ويبلغ المستعملون بأي تعديل جوهري بوسيلة ملائمة، وتستوفى موافقتهم وفقا للتشريع المعمول به عند استحداث معالجة تستلزم ذلك.</p>
+      </section>
+      <section id="article-15" aria-labelledby="heading-15">
+        <h2 id="heading-15">المادة 15 – القانون المطبق واللغة وتسوية النزاعات</h2>
+        <p>تخضع هذه السياسة للتشريع والتنظيم الجزائريين المعمول بهما. وفي حال وجود صعوبة في تفسيرها أو تطبيقها، يمكن للمستعمل الاتصال بالوزارة قصد إيجاد حل مناسب، دون المساس بطرق الطعن المقررة قانونا. وتخضع النزاعات للسلطات والجهات القضائية المختصة وفقا للقانون المطبق. وتحرر هذه السياسة باللغتين العربية والفرنسية، وتعتد النسخة العربية في حال اختلاف التفسير، مع مراعاة الأحكام القانونية الآمرة.</p>
+      </section>
+      <section id="article-16" aria-labelledby="heading-16">
+        <h2 id="heading-16">المادة 16 – بيانات الاتصال والشكاوى</h2>
+        <p>وزارة الدفاع الوطني – الجزائر</p>
+        <p>العنوان: ص.ب 184، الجزائر المحطة، الجزائر.</p>
+        <p>الهاتف: 021.71.15.15</p>
+        <p>البريد الإلكتروني: <a href="mailto:contact-mdn@mdn.dz" dir="ltr">contact-mdn@mdn.dz</a></p>
+        <p>الموقع الإلكتروني: <a href="https://www.mdn.dz" dir="ltr">https://www.mdn.dz</a></p>
+        <p>البريد الإلكتروني لمصلحة تطوير التطبيقات: <a href="mailto:dic@mdn.dz" dir="ltr">dic@mdn.dz</a></p>
+        <p>يمكن توجيه الاستفسارات المتعلقة بهذه السياسة وطلبات ممارسة الحقوق والشكاوى إلى جهات الاتصال المذكورة، مع تحديد اسم التطبيق.</p>
+      </section>
+    </article>
+  </main>
+  <footer><div class="wrap footer-row"><span>السليل · وزارة الدفاع الوطني</span><a href="#haut">العودة إلى الأعلى ↑</a></div></footer>
+</body>
+</html>
